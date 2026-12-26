@@ -4,6 +4,8 @@ A classroom-oriented implementation of **6-axis orientation estimation**
 on the Waveshare ESP32-S3-Matrix using its onboard **QMI8658 accelerometer
 and gyroscope**.
 
+https://github.com/user-attachments/assets/a981c1e9-e82c-4703-b79c-5574ea865cc3
+
 The project reads the IMU directly over I2C, estimates orientation using a
 hand-written **Madgwick filter**, converts the resulting quaternion to
 **roll, pitch, and yaw (RPY)**, and streams the result over USB serial.
