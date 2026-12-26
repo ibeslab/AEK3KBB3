@@ -2,9 +2,14 @@
 
 Two battery-powered **ESP8266 D1 Mini + MPU6050 (GY-521)** trackers: one upper arm and one forearm. The devices sample six-axis motion at **100 Hz** and broadcast UDP packets over the same **2.4 GHz Wi-Fi** network as an Ubuntu laptop. The laptop runs two independent 6-axis Madgwick filters and the anatomically shaped procedural left-arm renderer, with an optional original cylinder engineering view.
 
-<img width="300" alt="prototype_photo" src="https://github.com/user-attachments/assets/d52b2dec-abbd-4d4e-aae0-300aeddc5d3d" />
+__Prototype:__
 
-<img width="1176" height="833" alt="demo" src="https://github.com/user-attachments/assets/f0afd3da-6e09-4875-a0ff-661ddbce6994" />
+<img width="300" alt="prototype_photo" src="https://github.com/user-attachments/assets/91d9c0cb-edab-460d-8eb6-6d8047626808" />
+
+__Demonstration:__
+
+<img width="600" alt="demo" src="https://github.com/user-attachments/assets/25bea7fc-3968-4c6c-9d15-6ff82e9fac0c" />
+
 
 BLE is **not supported** by ESP8266; `IMU_UPPER` and `IMU_FOREARM` are identifiers inside UDP packets, not BLE advertising names.
 
