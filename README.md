@@ -3,6 +3,7 @@ ROBOTIKA MEDIKA
 
 ## Madgwick RPY
 
+https://github.com/user-attachments/assets/a981c1e9-e82c-4703-b79c-5574ea865cc3
 
 
 ## IMU-based tracker
